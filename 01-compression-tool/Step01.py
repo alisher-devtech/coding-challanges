@@ -13,7 +13,7 @@ def freqTable(data):
     return freq        
     
 
-raw_bytes = readFile(r"E:\Projects\Compression_Tool\test.txt")
+
 
 
 
