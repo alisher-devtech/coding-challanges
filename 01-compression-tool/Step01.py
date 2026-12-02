@@ -1,4 +1,3 @@
-
 def readFile(file_path):
     with  open(file_path , mode='rb') as f:
         data = f.read()
@@ -16,7 +15,7 @@ def freqTable(data):
 
 raw_bytes = readFile(r"E:\Projects\Compression_Tool\test.txt")
 freq_table = freqTable(raw_bytes)
-print(freq_table)
+
 
 
 
