@@ -1,7 +1,7 @@
 def readFile(file_path):
     with  open(file_path , mode='rb') as f:
         data = f.read()
-    return data
+return data
 
 def freqTable(data):
     freq = {}
@@ -10,7 +10,7 @@ def freqTable(data):
             freq[x] +=1
         else :
             freq[x] =1
-    return freq        
+return freq        
     
 
 
