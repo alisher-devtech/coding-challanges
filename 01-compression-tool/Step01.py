@@ -1,6 +1,6 @@
 def readFile(file_path):
-    with  open(file_path , mode='rb') as f:
-        data = f.read()
+    with  open(file_path , mode='rb') as file:
+        data = file.read()
 return data
 
 
